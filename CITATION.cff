@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "煤矿安全规程（2025修订）Markdown/JSON整理版"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - name: "ihsgn"
+date-released: "2026-05-24"
+version: "2025-md-json-1"
+keywords:
+  - "煤矿安全规程"
+  - "应急管理部令第17号"
+  - "煤矿安全"
+  - "China coal mine safety regulations"
+license: "CC0-1.0"
+repository-code: "https://github.com/wangshi-LN/coal-mine-safety-regulations-2025"
+abstract: "《煤矿安全规程》2025年修订文本的 Markdown、纯文本和结构化 JSON 整理版。"

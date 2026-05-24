@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+
+# Local OCR and dependency caches from the source workspace
+.ocr_pkgs/
+ocr_pkgs/
+rapidocr_pkg/
+__pycache__/
+*.pyc
+
+# Temporary extraction artifacts
+_pdftotext_extract.txt
+_raw_*.txt
+page*_xml.xml
+safehoo_coal.html
